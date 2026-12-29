@@ -1,0 +1,5 @@
+# wisun_set.txt のサンプル
+# このファイルを wisun_set.txt にリネームし、親機M5StickCのルート(/flash)へ置いてください。
+# 実物の認証ID/パスワードを書いた wisun_set.txt は絶対にGitHub等へ公開しないでください。
+BRID:00000000000000000000000000000000
+BRPSWD:000000000000

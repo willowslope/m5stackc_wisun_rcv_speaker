@@ -1,0 +1,5 @@
+# Bルート認証情報を含む設定ファイル（公開禁止）
+wisun_set.txt
+wisun_set_m.txt
+Wi-SUN_SCAN.txt
+__pycache__/
